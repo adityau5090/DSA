@@ -39,7 +39,7 @@ int main() {
 
     auto ans = lca(root, root->right, root->right->left->left);
 
-    cout<<ans->val;
+    cout<<"LCA : "<<ans->val;
 
     return 0;
 }
