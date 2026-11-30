@@ -51,8 +51,7 @@ int main() {
 
     root->right->right = new Node(9);
 
-    cout << "Maximum width of binary tree: "
-         << widthOfBT(root) << endl;
+    cout << "Maximum width of binary tree: "<< widthOfBT(root) << endl;
 
     return 0;
 }
