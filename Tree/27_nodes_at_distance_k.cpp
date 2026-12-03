@@ -1,3 +1,5 @@
+// Problem no 863 leetcode
+
 #include <bits/stdc++.h>
 using namespace std;
 
@@ -104,7 +106,7 @@ int main() {
     root->left->right->right = new Node(4);
 
     Node* target = root->left;  // Node 5
-    int k = 3;
+    int k = 2;
 
     vector<int> result = distanceK(root, target, k);
 
